@@ -1,1 +1,1 @@
-Initial content
+Hello, Git!
